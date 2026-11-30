@@ -27,10 +27,10 @@
     "require": {
         "php": "^8.2",
         "ext-json": "*",
-        "laravel/framework": "^10.44.0 || ^11.0"
+        "laravel/framework": "^10.44.0 || ^11.0 || ^12.0"
     },
     "require-dev": {
-        "orchestra/testbench": "^8.0 || ^9.0"
+        "orchestra/testbench": "^8.0 || ^9.0 || ^10.0"
     },
     "extra": {
         "laravel": {
